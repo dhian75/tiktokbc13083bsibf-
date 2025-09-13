@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
+    <title>Happy Birthday!!! :)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./final.css">
+</head>
+<body>
+    <audio class="song" id="backgroundMusic" loop>
+        <source src="./music/3.mp3">
+        Your browser isn't invited for super fun audio time.
+    </audio>
+
+    <script>
+        // Atur volume langsung
+        document.getElementById('backgroundMusic').volume = 0.5;
+    </script>
+
+    <div class="container">
+        <div class="heart-container">
+            <div class="heart"></div>
+        </div>
+        
+        <div class="content">
+            <h1 class="title">Happy Bithday Sayang</h1>
+            <h2 class="subtitle">yeyy umur 20 ni yee</h2>
+            <p class="subtitle">ada surat nihhh. dibacanya yahh. dibaca yang benerrr!!!</p>
+            
+            <div class="letters-container">
+                <!-- Letter 1: for shevina -->
+                <div class="letter-envelope" id="letter1" onclick="openLetter('letter1')">
+                    <div class="envelope">
+                        <div class="envelope-flap"></div>
+                        <div class="envelope-body">
+                            <div class="envelope-content">
+                                <h3>for shevinadira</h3>
+                                
+                                <span class="click-hint">di klik ndut.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="subtitle">Happy birthday yaa sayang 🤍 Semoga tahun ini banyak hal baik dateng ke hidupmu, dan aku bisa terus nemenin kamu di setiap langkah. Enjoy ur birthday dut!, tunggu kado dari aku ya hihihi.<br></p>
+
+            <div class="navigation-buttons">
+                <!-- Updated navigation to go to memories.html instead of gallery.html -->
+                <button onclick="window.location.href='memories.html'">Lihat Kenangan Kita</button>
+                <button onclick="window.location.href='index.html'">🏠 Halaman Utama</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal untuk Letter 1: Untuk Kamu -->
+    <div id="letterModal1" class="letter-modal">
+        <div class="letter-content">
+            <span class="close-letter" onclick="closeLetter('letterModal1')">&times;</span>
+            <div class="letter-paper">
+                <h2 class="letter-title">Untuk Kamu</h2>
+                <div class="letter-text">
+                    <p class="letter-date">Hari ini, di hari spesialmu</p>
+                    
+                    <p>Hi Cantik,</p>
+                    
+                    <p>Di hari dimana kamu berkepala dua ini, Aku bersyukur banget bisa ngelewatin banyak waktu sama kamu, dari awal kita bareng sampai sekarang. Aku lihat sendiri betapa hebatnya kamu jalanin semua kegiatan kuliah, organisasi, dan jadi koor grader anciss. Kamu hebat dan keren banget, dan aku kagum karena kamu bisa lewatin semuanya dengan memuaskan. </p> 
+                    
+                    <p>Kamu itu bukan cuma cantik di luar, tapi juga so beautiful inside. The way you handle everything with patience,cutenes, smile, and strength—it always inspires me. Kadang aku mikir, how lucky I am to have someone like you by my side.</p> 
+                    
+                    <p>tapi jangan lupa ya sayang. kalau kamu lagi cape ataupun jenuh dengan kegiatan kamu, inget ya i'll always be by your side sayang. segala keluh kesah dan kecapean kamu bisa kamu boleh ke aku. aku akan berusaha membantu kamu semaksimal aku, bikin kamu full lagi energinya yah</p> 
+                    
+                    <p>Aku sayang banget sama kamu, lebih dari apa yang bisa aku tulis di sini. You’re my home, my comfort, my favorite person. Aku janji bakal terus ada di sampingmu, support kamu, cheer for you, and love you in every single way I can. sama maafin aku juga ya sayang kalau aku masi kurang buat kamu aku bakal berusaha untuk jadi yang terbaik buat kamu yahh.</p> 
+                    
+                    <p>Semoga di umur yang baru ini, semua doa dan impianmu tercapai, semoga kamu selalu sehat,selalu beruntung, selalu bahagia, dan selalu merasa dicintai. Because you deserve all the love in this world.</p> 
+                    
+                    <p>Once again, happy birthday, Shevindira. Thank you for being you, thank you for being mine. I love you, today, tomorrow, and always.</p>
+                    
+                    <p class="letter-closing">Dengan perkataan yang yakin,</p>
+                    <p class="letter-signature">Dari aku yang ganteng bgtt</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Sweetalert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./script/final.js"></script>
+    
+</body>
+</html>

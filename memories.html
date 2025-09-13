@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" type="image/png" href="img/favicon.png" />
+    <title>Kenangan Kita - Happy Birthday!!! :)</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&family=Dancing+Script:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="memories.css">
+</head>
+<body>
+    <audio class="song" id="backgroundMusic" loop>
+        <source src="./music/2.mp3">
+        Your browser isn't invited for super fun audio time.
+    </audio>
+
+    <script>
+        document.getElementById('backgroundMusic').volume = 0.3;
+    </script>
+
+    <div class="container">
+        <div class="header">
+            <h1 class="title">Kenangan Kita</h1>
+            <p class="subtitle">Foto-foto random yang menyimpan cerita indah antara kita</p>
+        </div>
+
+        <div class="memories-grid">
+            <!-- Updated memory cards to use actual photos instead of upload system -->
+            <div class="memory-card" onclick="openMemory(1)">
+                <div class="memory-photo-container">
+                    <img src="public/1.jpg" class="memory-photo" alt="ini yang ulang tahun niehhh yalil cabang ciamizz">
+                    <div class="memory-overlay">
+                        <span class="memory-icon">🧏🏻‍♀💅🏻</span>
+                        <p class="memory-title">ini yang ulang tahun</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(2)">
+                <div class="memory-photo-container">
+                    <img src="public/2.jpg" class="memory-photo" alt="Momen Spesial Kita">
+                    <div class="memory-overlay">
+                        <span class="memory-icon">💕</span>
+                        <p class="memory-title">Recap ulang kita jadian xixi </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(3)">
+                <div class="memory-photo-container">
+                    <img src="public/3.jpg" class="memory-photo" alt="Saat Kita Tertawa Bersama">
+                    <div class="memory-overlay">
+                        <span class="memory-icon">👩🏻‍🔧🧑🏻‍🔧⚙️🔩</span>
+                        <p class="memory-title">COUPLE MATRICE!</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(4)">
+                <div class="memory-photo-container">
+                    <img src="public/4.jpg" class="memory-photo" alt="Perayaan Kecil Kita">
+                    <div class="memory-overlay">
+                        <span class="memory-icon">🎉</span>
+                        <p class="memory-title">Lagi Main</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(5)">
+                <div class="memory-photo-container">
+                    <img src="public/5.jpg" class="memory-photo" alt="Jalan-jalan Bareng">
+                    <div class="memory-overlay">
+                        <span class="memory-icon">🌸</span>
+                        <p class="memory-title">Jalan-jalan Bareng</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="memory-card" onclick="openMemory(6)">
+                <div class="memory-photo-container">
+                    <img src="public/6.jpg" class="memory-photo" alt="Kenangan Manis Lainnya">
+                    <div class="memory-overlay">
+                        <span class="memory-icon">💖</span>
+                        <p class="memory-title">pacarku yang cantik dan lusyu</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="message-section">
+            <div class="message-box">
+                <h3>Setiap Foto, menyimpnan Cerita</h3>
+                <p>Setiap momen yang kita lalui bersama adalah kenangan berharga yang akan selalu tersimpan di hati. Dari tawa hingga tangis, dari kebahagiaan hingga perjuangan, semua adalah bagian dari perjalanan indah kita.</p>
+                <p>Terima kasih ya sayang udah selalu sama aku. ini cuma beberapa dari kenangan yang aku tampilin masi ada banyaak lagi dan akan bertambah. semoga di awal kepala dua kamu selalu bahagia seperti di foto yah. aku selalu sayang sama kamu. Happy Birthday Shevinadira Syakiela Az-zahra, cewe yang suka ngambek tapi juga perhatian dan sayang sama aku.</p>
+            </div>
+        </div>
+
+        <!-- Added navigation buttons moved from final page -->
+        <div class="navigation-buttons">
+            <button onclick="window.location.href='final.html'">Kembali ke Pesan</button>
+            <button onclick="window.location.href='index.html'">🏠 Halaman Utama</button>
+            <button class="exit-button" onclick="exitWebsite()">✨ Selesai & Keluar</button>
+        </div>
+    </div>
+
+    <!-- Memory Modal -->
+    <div id="memoryModal" class="memory-modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeMemory()">&times;</span>
+            <div class="memory-display">
+                <!-- Updated modal to show actual photos -->
+                <div class="memory-image-container">
+                    <img id="modalPhoto" class="modal-photo" alt="Memory Photo">
+                </div>
+                <div class="memory-description">
+                    <h3 id="memoryTitle">Judul Kenangan</h3>
+                    <p id="memoryText">Deskripsi kenangan akan muncul di sini...</p>
+                    <small id="memoryDate">Tanggal kenangan</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Added exit confirmation modal -->
+    <div id="exitModal" class="exit-modal">
+        <div class="exit-content">
+            <div class="exit-icon">👋</div>
+            <h2>Terima Kasih!</h2>
+            <p>Makasi yahh udah mengunjungi dan membaca semua yang ada pada website spesial ini. Juga maaf kalau ada kata-katanya yang nyakitin ya atau kurang enak dibaca.</p>
+            <p>Semoga dihari ulang tahunmu yang ke-20 ini menjadi hari yang spesial dan tak terlupakan!</p>
+            <p>💕 See you sayang! 💕</p>
+            <p>ea jangan lupa mingkem awas kering tuh gigi.</p>
+            <div class="exit-buttons">
+                <button onclick="confirmExit()" class="confirm-exit">Ya, Keluar</button>
+                <button onclick="cancelExit()" class="cancel-exit">Batal</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sweetalert -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="memories.js"></script>
+    <script src="script/final.js"></script>
+</body>
+</html>
